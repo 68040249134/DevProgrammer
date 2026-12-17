@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\bin\Debug\net10.0\ShippingAssignment.exe
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\bin\Debug\net10.0\ShippingAssignment.deps.json
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\bin\Debug\net10.0\ShippingAssignment.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\bin\Debug\net10.0\ShippingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\bin\Debug\net10.0\ShippingAssignment.pdb
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\refint\ShippingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.pdb
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ShippingAssignment.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ShippingAssignment\obj\Debug\net10.0\ref\ShippingAssignment.dll

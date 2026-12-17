@@ -1,0 +1,14 @@
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\bin\Debug\net10.0\Assignment04_StudentID.exe
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\bin\Debug\net10.0\Assignment04_StudentID.deps.json
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\bin\Debug\net10.0\Assignment04_StudentID.runtimeconfig.json
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\bin\Debug\net10.0\Assignment04_StudentID.dll
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\bin\Debug\net10.0\Assignment04_StudentID.pdb
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.AssemblyInfoInputs.cache
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.AssemblyInfo.cs
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.csproj.CoreCompileInputs.cache
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.dll
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\refint\Assignment04_StudentID.dll
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.pdb
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\Assignment04_StudentID.genruntimeconfig.cache
+C:\Users\happy\Desktop\134 work4\Assignment04_StudentID\obj\Debug\net10.0\ref\Assignment04_StudentID.dll

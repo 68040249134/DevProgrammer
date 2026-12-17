@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\bin\Debug\net10.0\ParkingAssignment.exe
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\bin\Debug\net10.0\ParkingAssignment.deps.json
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\bin\Debug\net10.0\ParkingAssignment.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\bin\Debug\net10.0\ParkingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\bin\Debug\net10.0\ParkingAssignment.pdb
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\refint\ParkingAssignment.dll
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.pdb
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ParkingAssignment.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\134rapepat\Assignment\ParkingAssignment\obj\Debug\net10.0\ref\ParkingAssignment.dll
